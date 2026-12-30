@@ -1,0 +1,28 @@
+{
+  "name": "cicd-flow",
+  "version": "1.1.0",
+  "description": "Express + TypeScript CI/CD lab with GitHub Actions",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/**/*.test.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
